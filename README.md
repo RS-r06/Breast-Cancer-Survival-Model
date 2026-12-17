@@ -192,13 +192,6 @@ almost the same validation results (concordance 0.687, O/E 1.03, slope 1.08).
 - Only the variables in both datasets could be used. Modern tools such as
   PREDICT also use HER2 status, Ki-67 and how the cancer was found.
 
-## What I learned
-
-[FILL IN: two or three sentences in your own words, once you have worked
-through the code. For example: why external validation matters more than a
-good fit, what the calibration slope tells you that concordance does not, or
-what the fading oestrogen receptor effect means for the model.]
-
 ## Project layout
 
 ```
